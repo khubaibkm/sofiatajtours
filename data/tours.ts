@@ -145,10 +145,10 @@ const baseTours: Tour[] = [
       "Witness the breathtaking beauty of the Taj Mahal at sunrise, when the monument glows in golden light. This early morning tour offers a magical experience with fewer crowds and stunning photo opportunities. Transform into royalty with FREE traditional Indian attire - flowing Sarees for women and elegant Kurtas for men. Imagine yourself draped in vibrant traditional dress as the sunrise paints the Taj Mahal in golden hues - the perfect recipe for once-in-a-lifetime photographs!",
     location: "Delhi to Agra",
     duration: "11 Hours",
-    price: 51,
-    priceINR: 4636.20,
-    originalPrice: 120,
-    originalPriceINR: 10909,
+    price: 30,
+    priceINR: 2727,
+    originalPrice: 65,
+    originalPriceINR: 5909,
     category: "taj-mahal",
     features: ["Pickup Available", "Traditional Indian Dress", "Skip the ticket line"],
     images: [
@@ -254,10 +254,10 @@ const baseTours: Tour[] = [
       "Experience the Taj Mahal like never before on this same-day tour from Delhi! Includes FREE traditional Indian dress (Saree/Kurta) for stunning photoshoots, private AC car, skip-the-line tickets, expert guide, and visits to Taj Mahal & Agra Fort. Perfect for couples, families, and solo travelers. Book now, pay on arrival!",
     location: "Delhi to Agra",
     duration: "10-12 Hours",
-    price: 51,
-    priceINR: 4636.20,
-    originalPrice: 120,
-    originalPriceINR: 10909,
+    price: 30,
+    priceINR: 2727,
+    originalPrice: 65,
+    originalPriceINR: 5909,
     category: "taj-mahal",
     features: ["Pickup Available", "Traditional Indian Dress", "Private AC Car", "Professional Guide"],
     images: [
@@ -301,7 +301,7 @@ const baseTours: Tour[] = [
         day: 1,
         title: "Same Day Taj Mahal Cultural Experience from Delhi",
         description:
-          "Early morning pickup from your Delhi hotel or airport in a comfortable private AC car. Drive to Agra via the Yamuna Expressway (approximately 3 hours). Upon arrival, meet your professional English-speaking guide. Visit the iconic Taj Mahal, one of the Seven Wonders of the World, built by Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal. Wear complimentary traditional Indian dress (Saree for women / Kurta for men) to create unforgettable photographs against the stunning white marble monument. Continue to the majestic Agra Fort, a UNESCO World Heritage Site that served as the former residence of Mughal emperors. Explore the grand red sandstone fortress with its beautiful palaces, mosques, and audience halls. Visit a local marble art workshop to see skilled craftsmen creating intricate inlay work similar to that found in the Taj Mahal. Drive back to Delhi and drop-off at your hotel or airport. Tour duration: 10-12 hours. Group Size: Private experience for 2-10 guests. Note: Monument entrance tickets and personal expenses are not included. Pricing varies by group size - 2 people: $120 per person, 3-4 people: $100 per person, 5-10 people: $85 per person. Children (5-10 years) receive 50% discount, Infants (0-4 years) are free.",
+          "Early morning pickup from your Delhi hotel or airport in a comfortable private AC car. Drive to Agra via the Yamuna Expressway (approximately 3 hours). Upon arrival, meet your professional English-speaking guide. Visit the iconic Taj Mahal, one of the Seven Wonders of the World, built by Emperor Shah Jahan in memory of his beloved wife Mumtaz Mahal. Wear complimentary traditional Indian dress (Saree for women / Kurta for men) to create unforgettable photographs against the stunning white marble monument. Continue to the majestic Agra Fort, a UNESCO World Heritage Site that served as the former residence of Mughal emperors. Explore the grand red sandstone fortress with its beautiful palaces, mosques, and audience halls. Visit a local marble art workshop to see skilled craftsmen creating intricate inlay work similar to that found in the Taj Mahal. Drive back to Delhi and drop-off at your hotel or airport. Tour duration: 10-12 hours. Group Size: Private experience for 2-10 guests. Note: Monument entrance tickets and personal expenses are not included. Price: $30 per person. Children (5-10 years) receive 50% discount, Infants (0-4 years) are free.",
       },
     ],
     faqs: [
@@ -339,7 +339,7 @@ const baseTours: Tour[] = [
       },
       {
         question: "Can solo travelers join this Taj Mahal tour?",
-        answer: "Yes! Solo travelers are welcome. Since this is a private tour, you'll have the car and guide exclusively to yourself. The per-person price is $120 for solo travelers. It's a safe, comfortable, and personalized experience perfect for solo exploration."
+        answer: "Yes! Solo travelers are welcome. Since this is a private tour, you'll have the car and guide exclusively to yourself. The price is $30 per person. It's a safe, comfortable, and personalized experience perfect for solo exploration."
       },
       {
         question: "What should I wear to the Taj Mahal?",
