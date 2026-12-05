@@ -43,6 +43,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Blog posts
   const blogPosts = [
     {
+      url: `${baseUrl}/blog/agra-mas-alla-del-taj-mahal-casco-antiguo`,
+      lastModified: new Date("2026-12-05"),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/blog/india-y-nepal-15-dias-itinerario`,
+      lastModified: new Date("2026-12-05"),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/blog/india-15-dias-itinerario-rajastan-kerala`,
+      lastModified: new Date("2026-12-05"),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/blog/ranthambore-tiger-safari-golden-triangle`,
       lastModified: new Date("2026-09-30"),
       changeFrequency: "monthly" as const,

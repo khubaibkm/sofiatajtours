@@ -132,6 +132,10 @@ export function Footer() {
         <div className="border-t border-primary-foreground/20 pt-8">
           <p className="text-center text-sm opacity-75">
             © {new Date().getFullYear()} Sofia Taj Tours. All rights reserved.
+            <span className="mx-2">·</span>
+            <Link href="/image-credits" className="hover:underline">
+              Image credits
+            </Link>
           </p>
         </div>
       </div>

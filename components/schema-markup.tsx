@@ -145,6 +145,7 @@ export function BlogPostingSchema({
   url,
   datePublished,
   dateModified,
+  inLanguage = "en",
 }: {
   headline: string
   description: string
@@ -152,6 +153,7 @@ export function BlogPostingSchema({
   url: string
   datePublished: string
   dateModified?: string
+  inLanguage?: string
 }) {
   const schema = {
     "@context": "https://schema.org",
@@ -162,6 +164,7 @@ export function BlogPostingSchema({
     image: [`https://www.sofiatajtours.com${image}`],
     datePublished,
     dateModified: dateModified || datePublished,
+    inLanguage,
     author: { "@type": "Organization", name: "Sofia Taj Tours", url: "https://www.sofiatajtours.com" },
     publisher: {
       "@type": "Organization",

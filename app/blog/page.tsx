@@ -15,6 +15,33 @@ export const metadata: Metadata = {
 
 const blogPosts = [
   {
+    slug: "agra-mas-alla-del-taj-mahal-casco-antiguo",
+    title: "Agra más allá del Taj Mahal: guía del casco antiguo, sus bazares, templos y sabores",
+    excerpt: "Jama Masjid, el templo Mankameshwar, el mercado de especias, Kinari y Johari Bazaar, qué comer y cómo vestirse: una ruta a pie de 3 horas por la Agra más auténtica.",
+    image: "/images/tours/old-agra/old-agra-bazaar.jpg",
+    category: "Cultura",
+    readTime: "9 min de lectura",
+    date: "2026-12-05",
+  },
+  {
+    slug: "india-y-nepal-15-dias-itinerario",
+    title: "India y Nepal en 15 días: itinerario, frontera, visados y consejos",
+    excerpt: "Del Taj Mahal y el Ganges a Lumbini, Chitwan, Katmandú y Pokhara. Ruta día a día, cómo cruzar la frontera por Sunauli, visados y mejor época.",
+    image: "/images/tours/india-nepal/annapurna-from-sarangkot.jpg",
+    category: "Itinerarios",
+    readTime: "13 min de lectura",
+    date: "2026-12-05",
+  },
+  {
+    slug: "india-15-dias-itinerario-rajastan-kerala",
+    title: "India en 15 días: itinerario por Delhi, Agra, Rajastán y Kerala",
+    excerpt: "El Taj Mahal, Jaipur y Jodhpur, y después Kochi, Munnar y una noche en barco casa en Alleppey. Ruta día a día, mejor época y consejos prácticos.",
+    image: "/images/tours/india-kerala/kerala-houseboat.jpg",
+    category: "Itinerarios",
+    readTime: "12 min de lectura",
+    date: "2026-12-05",
+  },
+  {
     slug: "ranthambore-tiger-safari-golden-triangle",
     title: "Ranthambore Tiger Safari + Golden Triangle: How to Add Wildlife to Your India Trip",
     excerpt: "Add a tiger safari to Delhi, Agra and Jaipur. Best time to go, canter vs jeep, what to pack, realistic expectations and a sample 6-day route.",
